@@ -47,6 +47,23 @@
         "aws"
       ],
       "allowedVersions": "!/^5\\.98\\.0$/"
+    },
+    {
+      "matchManagers": [
+        "terraform"
+      ],
+      "matchDepTypes": [
+        "provider",
+        "required_provider",
+        "required_version"
+      ],
+      "enabled": false
+    },
+    {
+      "matchManagers": [
+        "terraform-version"
+      ],
+      "enabled": false
     }
   ]
 }
